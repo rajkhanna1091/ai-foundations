@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "I recorded your message: 'hello'"
+  },
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "I recorded your message: 'hi'"
+  },
+  {
+    "role": "user",
+    "content": "welcome"
+  },
+  {
+    "role": "assistant",
+    "content": "I recorded your message: 'welcome'"
+  }
+]
