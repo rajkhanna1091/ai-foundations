@@ -1,0 +1,7 @@
+Today's goal: Make our Python programs think (conditionals), keep running (loops), and clean messy human text (input cleaning)—just like a real AI chatbot.
+
+Conditionals (if / elif / else), Loops (for and while), and Input Cleaning—the building blocks for keeping an AI chatbot running and handling messy user input.
+
+How Python Make Decisons
+Python checks conditions from top to bottom and executes only the first block that evaluates to True. Everything indented by 4 spaces belongs to that block.
+
